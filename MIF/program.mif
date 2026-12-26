@@ -1,0 +1,13 @@
+width=9;
+depth=32;
+address_radix=uns;
+data_radix=bin;
+
+content begin
+    [0..31] : 000000000; % Mặc định gán 0 cho toàn bộ 32 ô nhớ %
+    0 : 001000000; % mvi R0, #D %
+    1 : 000000101; % #D = 5 %
+    2 : 001001000; % mvi R1, #D %
+    3 : 000000011; % #D = 3 %
+    4 : 010000001; % add R0, R1 %
+end;
